@@ -202,7 +202,7 @@ def main():
 
    summary = [f"💻 <b>Daily KSA Laptop Report ({MIN_SAR:,}–{MAX_SAR:,} SAR)</b>\n🕒 {riyadh_now}\n"]
     for st, count in store_counts.items():
-        summary.append(f"• <b>{st}:</b> {count} builds in budget")
+        summary.append(f"• <b>{st}:</b> {count} laptops in budget")
     summary.append(f"\n📱 <a href='{SHOP_URL}'>Open Your Shop App to Browse Specs & Compare →</a>")
     send_telegram("\n".join(summary))
 
