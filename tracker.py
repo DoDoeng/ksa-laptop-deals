@@ -131,9 +131,9 @@ def extract_products(store_name, base_url, html):
             continue
 
         seen_titles.add(title)
-        found.append({
-            "id": f"PCD::{title[:60]}",
-            "store": "PCD",
+       found.append({
+            "id": f"{store_name}::{title[:100]}",
+            "store": store_name,
             "title": title,
             "price": price,
             "url": href,
