@@ -161,7 +161,7 @@ def main():
         try:
             html = fetch_html(s["url"], s["use_browser"])
             products = extract_products(store, s["url"], html)
-            print(f"{store}: found {len(products)} builds in budget")
+            print(f"{store}: found {len(products)} laptops in budget")
         except Exception as e:
             products = []
             print(f"Error on {store}: {e}")
