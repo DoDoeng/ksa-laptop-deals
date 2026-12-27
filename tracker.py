@@ -193,7 +193,7 @@ def main():
         if pid not in new_items and store_counts.get(item["store"], 0) == 0:
             new_items[pid] = item
 riyadh_now = datetime.now(timezone(timedelta(hours=3))).strftime("%Y-%m-%d %I:%M %p KSA")
-    output = {"updated_at": riyadh_now, "items": new_items}
+output = {"updated_at": riyadh_now, "items": new_items}
 
     with open(DATA_FILE, "w", encoding="utf-8") as f:
         json.dump(output, f, indent=2, ensure_ascii=False)
