@@ -17,12 +17,12 @@ MAX_SAR = 6200
 STORES = [
     {
         "store": "PCD",
-        "url": "https://pcd.com.sa/en/product-category/professional-pcs?min_price=4500&max_price=6200",
+        "url": "https://pcd.com.sa/en/product-category/laptops?min_price=4500&max_price=6200",
         "use_browser": True,
     },
     {
         "store": "Amazon.sa",
-        "url": "https://www.amazon.sa/s?k=PC+Prebuilt",
+        "url": "https://www.amazon.sa/s?k=gaming+laptop+rtx",
         "use_browser": True,
     },
 ]
