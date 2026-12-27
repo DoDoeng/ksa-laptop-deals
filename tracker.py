@@ -192,21 +192,20 @@ def main():
     for pid, item in old_items.items():
         if pid not in new_items and store_counts.get(item["store"], 0) == 0:
             new_items[pid] = item
-
-    riyadh_now = datetime.now(timezone(timedelta(hours=3))).strftime("%Y-%m-%d %I:%M %p KSA")
+riyadh_now = datetime.now(timezone(timedelta(hours=3))).strftime("%Y-%m-%d %I:%M %p KSA")
     output = {"updated_at": riyadh_now, "items": new_items}
 
     with open(DATA_FILE, "w", encoding="utf-8") as f:
         json.dump(output, f, indent=2, ensure_ascii=False)
 
-   summary = [f"💻 <b>Daily KSA Laptop Report ({MIN_SAR:,}–{MAX_SAR:,} SAR)</b>\n🕒 {riyadh_now}\n"]
+    summary = [f"💻 <b>Daily KSA Laptop Report ({MIN_SAR:,}–{MAX_SAR:,} SAR)</b>\n🕒 {riyadh_now}\n"]
     for st, count in store_counts.items():
         summary.append(f"• <b>{st}:</b> {count} laptops in budget")
     summary.append(f"\n📱 <a href='{SHOP_URL}'>Open Your Shop App to Browse Specs & Compare →</a>")
     send_telegram("\n".join(summary))
 
     if highlights:
-       alert_msg = "🔥 <b>Price Drops & New Laptops in Budget!</b>\n\n" + "\n".join(highlights[:12])
+        alert_msg = "🔥 <b>Price Drops & New Laptops in Budget!</b>\n\n" + "\n".join(highlights[:12])
         send_telegram(alert_msg)
 
 if __name__ == "__main__":
