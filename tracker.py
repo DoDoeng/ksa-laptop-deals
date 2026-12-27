@@ -63,7 +63,7 @@ def parse_price(text):
     if not text:
         return None
     cleaned_models = re.sub(
-        r"(?:RTX|GTX|RX|i5|i7|i9|Ryzen\s*\d|DDR\d|SSD|RAM|GB|TB|W)\s*\d{3,4}",
+        r"(?:RTX|GTX|RX|Core\s*Ultra\s*\d|Ryzen(?:\s*AI)?\s*\d|i[3579]|DDR\d|LPDDR\d|SSD|RAM|GB|TB|Hz|W)[\s-]*\d{2,5}[A-Z]*",
         "",
         text,
         flags=re.IGNORECASE,
