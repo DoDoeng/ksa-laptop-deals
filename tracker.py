@@ -94,8 +94,8 @@ def extract_products(store_name, base_url, html):
             title = re.sub(r"\s+", " ", title_el.get_text(" ", strip=True))
             if title in seen_titles:
                 continue
-            seen_titles.add(title)
-           found.append({
+           seen_titles.add(title)
+            found.append({
                 "id": f"{store_name}::{title[:100]}",
                 "store": store_name,
                 "title": title,
@@ -130,15 +130,14 @@ def extract_products(store_name, base_url, html):
         if not price or not (MIN_SAR <= price <= MAX_SAR):
             continue
 
-        seen_titles.add(title)
-       found.append({
+       seen_titles.add(title)
+        found.append({
             "id": f"{store_name}::{title[:100]}",
             "store": store_name,
             "title": title,
             "price": price,
             "url": href,
         })
-
     return found
 
 def send_telegram(msg):
