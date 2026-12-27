@@ -200,7 +200,7 @@ def main():
     with open(DATA_FILE, "w", encoding="utf-8") as f:
         json.dump(output, f, indent=2, ensure_ascii=False)
 
-    summary = [f"🖥 <b>Daily KSA Pre-Built Report (5k–6k SAR)</b>\n🕒 {riyadh_now}\n"]
+   summary = [f"💻 <b>Daily KSA Laptop Report ({MIN_SAR:,}–{MAX_SAR:,} SAR)</b>\n🕒 {riyadh_now}\n"]
     for st, count in store_counts.items():
         summary.append(f"• <b>{st}:</b> {count} builds in budget")
     summary.append(f"\n📱 <a href='{SHOP_URL}'>Open Your Shop App to Browse Specs & Compare →</a>")
