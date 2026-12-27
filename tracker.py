@@ -207,7 +207,7 @@ def main():
     send_telegram("\n".join(summary))
 
     if highlights:
-        alert_msg = "🔥 <b>Price Drops & New Builds in Budget!</b>\n\n" + "\n".join(highlights[:12])
+       alert_msg = "🔥 <b>Price Drops & New Laptops in Budget!</b>\n\n" + "\n".join(highlights[:12])
         send_telegram(alert_msg)
 
 if __name__ == "__main__":
