@@ -94,7 +94,7 @@ def extract_products(store_name, base_url, html):
             title = re.sub(r"\s+", " ", title_el.get_text(" ", strip=True))
             if title in seen_titles:
                 continue
-           seen_titles.add(title)
+            seen_titles.add(title)
             found.append({
                 "id": f"{store_name}::{title[:100]}",
                 "store": store_name,
