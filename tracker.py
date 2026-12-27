@@ -95,8 +95,8 @@ def extract_products(store_name, base_url, html):
             if title in seen_titles:
                 continue
             seen_titles.add(title)
-            found.append({
-                "id": f"{store_name}::{title[:60]}",
+           found.append({
+                "id": f"{store_name}::{title[:100]}",
                 "store": store_name,
                 "title": title,
                 "price": price,
