@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 01:42 AM KSA",
+  "updated_at": "2026-12-28 08:29 PM KSA",
   "items": {
     "PCD::GIGABYTE Gaming A16 CTH Laptop – 16\" WUXGA IPS 165Hz Display, Intel Core i7-13620H, NVIDIA GeForce R": {
       "id": "PCD::GIGABYTE Gaming A16 CTH Laptop – 16\" WUXGA IPS 165Hz Display, Intel Core i7-13620H, NVIDIA GeForce R",
@@ -7,7 +7,7 @@
       "title": "GIGABYTE Gaming A16 CTH Laptop – 16\" WUXGA IPS 165Hz Display, Intel Core i7-13620H, NVIDIA GeForce RTX 5050 8GB, 16GB RAM, 1TB SSD, English-Arabic Keyboard, DOS, Black (CTHI3AE894SD)",
       "price": 5199.0,
       "url": "https://pcd.com.sa/en/product/gigabyte-gaming-a16-cth-laptop-16-wuxga-ips-165-hz-display-intel-core-i7-13620-h-nvidia-ge-force-rtx-5050-8-gb-16-gb-ram-1-tb-ssd-english-arabic-keyboard-dos-black-cthi-3-ae-894-sd",
-      "prev_price": null,
+      "prev_price": 5199.0,
       "lowest_price": 5199.0,
       "status": "tracked"
     },
@@ -15,19 +15,19 @@
       "id": "PCD::GIGABYTE Gaming A16 CVH Laptop – 16\" WUXGA IPS 165Hz Display, Intel Core i7-13620H, NVIDIA GeForce R",
       "store": "PCD",
       "title": "GIGABYTE Gaming A16 CVH Laptop – 16\" WUXGA IPS 165Hz Display, Intel Core i7-13620H, NVIDIA GeForce RTX 5060 8GB, 16GB RAM, 1TB SSD, English-Arabic Keyboard, Win11, Black (CVHI3AE894SH)",
-      "price": 5899.0,
+      "price": 5799.0,
       "url": "https://pcd.com.sa/en/product/gigabyte-gaming-a16-cvh-laptop-16-wuxga-ips-165-hz-display-intel-core-i7-13620-h-nvidia-ge-force-rtx-5060-8-gb-16-gb-ram-1-tb-ssd-english-arabic-keyboard-win11-black-cvhi-3-ae-894-sh",
-      "prev_price": null,
-      "lowest_price": 5899.0,
-      "status": "tracked"
+      "prev_price": 5899.0,
+      "lowest_price": 5799.0,
+      "status": "drop"
     },
     "Amazon.sa::Lenovo LOQ 15ARP10E, 15.6-inch 144Hz FHD IPS Display, AMD Ryzen 7 170, 16GB DDR5 RAM, 512GB SSD, NVI": {
       "id": "Amazon.sa::Lenovo LOQ 15ARP10E, 15.6-inch 144Hz FHD IPS Display, AMD Ryzen 7 170, 16GB DDR5 RAM, 512GB SSD, NVI",
       "store": "Amazon.sa",
       "title": "Lenovo LOQ 15ARP10E, 15.6-inch 144Hz FHD IPS Display, AMD Ryzen 7 170, 16GB DDR5 RAM, 512GB SSD, NVIDIA GeForce RTX 4050 6GB GDDR6, AI, Wi-Fi 6, Win11 Home, Luna Grey",
       "price": 4731.46,
-      "url": "https://www.amazon.sa/-/en/Lenovo-15ARP10E-15-6-inch-Display-GeForce/dp/B0H7WDVYJF/ref=sr_1_4",
-      "prev_price": null,
+      "url": "https://www.amazon.sa/-/en/Lenovo-15ARP10E-15-6-inch-Display-GeForce/dp/B0H7WDVYJF/ref=sr_1_2",
+      "prev_price": 4731.46,
       "lowest_price": 4731.46,
       "status": "tracked"
     },
@@ -37,7 +37,7 @@
       "title": "HP Victus 15.6 in 144Hz Full HD Gaming Laptop | AMD Ryzen 7 7445HS |NVIDIA GeForce RTX 4050|Copilot |Backlit| 16GB DDR5 RAM | 512GB SSD |Mica Silver |Windows 11 Home |",
       "price": 4599.0,
       "url": "https://www.amazon.sa/-/en/HP-GeForce-Copilot-Backlit-Windows/dp/B0FH9P1XJV/ref=sr_1_5",
-      "prev_price": null,
+      "prev_price": 4599.0,
       "lowest_price": 4599.0,
       "status": "tracked"
     },
@@ -47,8 +47,18 @@
       "title": "Lenovo LOQ Gaming AI Laptop 15.6 inches FHD IPS 144Hz (100% sRGB FreeSync) AMD 8-core Ryzen 7 170 16GB RAM 512GB SSD GeForce RTX 5050 GDDR7 (440 AI Tops) Backlit Nahimic Privacy Camera Win11 ICP Acc",
       "price": 5727.0,
       "url": "https://www.amazon.sa/-/en/Lenovo-LOQ-FreeSync-GeForce-Backlit/dp/B0HCNXD7LL/ref=sr_1_6",
-      "prev_price": null,
+      "prev_price": 5727.0,
       "lowest_price": 5727.0,
+      "status": "tracked"
+    },
+    "Amazon.sa::MSI Cyborg 15 Gaming Laptop| 15.6\" FHD (1920*1080), 144Hz| IIntel® Core™ 7 240H|16GB RAM| 512GB NVMe": {
+      "id": "Amazon.sa::MSI Cyborg 15 Gaming Laptop| 15.6\" FHD (1920*1080), 144Hz| IIntel® Core™ 7 240H|16GB RAM| 512GB NVMe",
+      "store": "Amazon.sa",
+      "title": "MSI Cyborg 15 Gaming Laptop| 15.6\" FHD (1920*1080), 144Hz| IIntel® Core™ 7 240H|16GB RAM| 512GB NVMePCIe SSD Gen4| NVIDIA® GeForce RTX™ 5050 Laptop GPU, GDDR7 8GB|Windows11 Home Plus|Translucent Black",
+      "price": 5801.0,
+      "url": "https://www.amazon.sa/-/en/MSI-IIntel%C2%AE-NVMePCIe-Windows11-Translucent/dp/B0GN2Q38ZL/ref=sr_1_7",
+      "prev_price": 5801.0,
+      "lowest_price": 5801.0,
       "status": "tracked"
     },
     "Amazon.sa::Gaming Laptop GIGABYTE Gaming A16 CVH Laptop, 16\" WUXGA IPS 165Hz Display, Intel Core i7-13620H, 16G": {
@@ -57,28 +67,8 @@
       "title": "Gaming Laptop GIGABYTE Gaming A16 CVH Laptop, 16\" WUXGA IPS 165Hz Display, Intel Core i7-13620H, 16GB RAM, 1TB SSD, GeForce RTX 5060 8GB Graphics, English-Arabic Keyboard, Win11, Black (CVHI3AE894SH)",
       "price": 5899.0,
       "url": "https://www.amazon.sa/-/en/GIGABYTE-i7-13620H-Graphics-English-Arabic-CVHI3AE894SH/dp/B0GXSG11PJ/ref=sr_1_9",
-      "prev_price": null,
+      "prev_price": 5899.0,
       "lowest_price": 5899.0,
-      "status": "tracked"
-    },
-    "Amazon.sa::MSI Cyborg 15 Gaming Laptop| 15.6\" FHD (1920*1080), 144Hz| IIntel® Core™ 7 240H|16GB RAM| 512GB NVMe": {
-      "id": "Amazon.sa::MSI Cyborg 15 Gaming Laptop| 15.6\" FHD (1920*1080), 144Hz| IIntel® Core™ 7 240H|16GB RAM| 512GB NVMe",
-      "store": "Amazon.sa",
-      "title": "MSI Cyborg 15 Gaming Laptop| 15.6\" FHD (1920*1080), 144Hz| IIntel® Core™ 7 240H|16GB RAM| 512GB NVMePCIe SSD Gen4| NVIDIA® GeForce RTX™ 5050 Laptop GPU, GDDR7 8GB|Windows11 Home Plus|Translucent Black",
-      "price": 5801.0,
-      "url": "https://www.amazon.sa/-/en/MSI-IIntel%C2%AE-NVMePCIe-Windows11-Translucent/dp/B0GN2Q38ZL/ref=sr_1_10",
-      "prev_price": null,
-      "lowest_price": 5801.0,
-      "status": "tracked"
-    },
-    "Amazon.sa::ASUS TUF Gaming A15, Gaming Laptop, AMD Ryzen 7 155, RTX 3050 GPU (16GB/512GB/39.62 cms (15.6) FHD/W": {
-      "id": "Amazon.sa::ASUS TUF Gaming A15, Gaming Laptop, AMD Ryzen 7 155, RTX 3050 GPU (16GB/512GB/39.62 cms (15.6) FHD/W",
-      "store": "Amazon.sa",
-      "title": "ASUS TUF Gaming A15, Gaming Laptop, AMD Ryzen 7 155, RTX 3050 GPU (16GB/512GB/39.62 cms (15.6) FHD/Windows 11 Home) FA506NCG-HN443W",
-      "price": 5127.0,
-      "url": "https://www.amazon.sa/-/en/ASUS-Gaming-Laptop-Windows-FA506NCG-HN443W/dp/B0HLSSC9LG/ref=sr_1_13",
-      "prev_price": null,
-      "lowest_price": 5127.0,
       "status": "tracked"
     },
     "Amazon.sa::HP Victus 15 Gaming Laptop (15.6\" FHD 144Hz, NVIDIA RTX 4050 6GB, AMD Ryzen 7 7445HS, 16GB DDR5 RAM,": {
@@ -86,8 +76,8 @@
       "store": "Amazon.sa",
       "title": "HP Victus 15 Gaming Laptop (15.6\" FHD 144Hz, NVIDIA RTX 4050 6GB, AMD Ryzen 7 7445HS, 16GB DDR5 RAM, 512GB SSD, 6-Core (>Intel i7-13700H)), Backlit Keyboard, Ethernet, Webcam, Wi-Fi 6",
       "price": 4568.1,
-      "url": "https://www.amazon.sa/-/en/HP-Victus-15-i7-13700H-Keyboard/dp/B0DWS9LJBH/ref=sr_1_14",
-      "prev_price": null,
+      "url": "https://www.amazon.sa/-/en/HP-Victus-15-i7-13700H-Keyboard/dp/B0DWS9LJBH/ref=sr_1_10",
+      "prev_price": 4568.1,
       "lowest_price": 4568.1,
       "status": "tracked"
     },
@@ -96,9 +86,19 @@
       "store": "Amazon.sa",
       "title": "Lenovo LOQ-E 15.6\" FHD 144Hz Gaming Laptop AMD Ryzen 7 7735HS 16GB DDR5 512GB SSD NVIDIA GeForce RTX 4050 Luna Gray",
       "price": 4559.31,
-      "url": "https://www.amazon.sa/-/en/Lenovo-Gaming-Laptop-7735HS-GeForce/dp/B0FMFQ8QJ5/ref=sr_1_16",
-      "prev_price": null,
+      "url": "https://www.amazon.sa/-/en/Lenovo-Gaming-Laptop-7735HS-GeForce/dp/B0FMFQ8QJ5/ref=sr_1_14",
+      "prev_price": 4559.31,
       "lowest_price": 4559.31,
+      "status": "tracked"
+    },
+    "Amazon.sa::ASUS TUF Gaming A15, Gaming Laptop, AMD Ryzen 7 155, RTX 3050 GPU (16GB/512GB/39.62 cms (15.6) FHD/W": {
+      "id": "Amazon.sa::ASUS TUF Gaming A15, Gaming Laptop, AMD Ryzen 7 155, RTX 3050 GPU (16GB/512GB/39.62 cms (15.6) FHD/W",
+      "store": "Amazon.sa",
+      "title": "ASUS TUF Gaming A15, Gaming Laptop, AMD Ryzen 7 155, RTX 3050 GPU (16GB/512GB/39.62 cms (15.6) FHD/Windows 11 Home) FA506NCG-HN443W",
+      "price": 5127.0,
+      "url": "https://www.amazon.sa/-/en/ASUS-Gaming-Laptop-Windows-FA506NCG-HN443W/dp/B0HLSSC9LG/ref=sr_1_15",
+      "prev_price": 5127.0,
+      "lowest_price": 5127.0,
       "status": "tracked"
     },
     "Amazon.sa::ASUS TUF Gaming F16, Intel Core 5 210H Processor, 14th Generation Gaming Laptop (RTX 3050-6GB/65WTGP": {
@@ -107,8 +107,18 @@
       "title": "ASUS TUF Gaming F16, Intel Core 5 210H Processor, 14th Generation Gaming Laptop (RTX 3050-6GB/65WTGP/16GB/512GB/FHD+/40.6 cm/144Hz/Windows 11/M365 Basic (1 year)*/Office 2024/Mecha Gray/2.20 Kg)",
       "price": 5199.0,
       "url": "https://www.amazon.sa/-/en/ASUS-Processor-Generation-3050-6GB-Windows/dp/B0GC5T8YXL/ref=sr_1_17",
-      "prev_price": null,
+      "prev_price": 5199.0,
       "lowest_price": 5199.0,
+      "status": "tracked"
+    },
+    "Amazon.sa::HP Victus 15 2024 Gaming Laptop, 39.6 cm FHD IPS 144Hz, Intel i5-13420H 8-Core, NVIDIA GeForce RTX 3": {
+      "id": "Amazon.sa::HP Victus 15 2024 Gaming Laptop, 39.6 cm FHD IPS 144Hz, Intel i5-13420H 8-Core, NVIDIA GeForce RTX 3",
+      "store": "Amazon.sa",
+      "title": "HP Victus 15 2024 Gaming Laptop, 39.6 cm FHD IPS 144Hz, Intel i5-13420H 8-Core, NVIDIA GeForce RTX 3050 6GB GDDR6, 48GB DDR4 2TB SSD, Backlit Keyboard, Wi-Fi 6, Win11 Home, 32GB USB COU",
+      "price": 4866.0,
+      "url": "https://www.amazon.sa/-/en/HP-i5-13420H-GeForce-Backlit-Keyboard/dp/B0FLQ27JWJ/ref=sr_1_19",
+      "prev_price": 4866.0,
+      "lowest_price": 4866.0,
       "status": "tracked"
     },
     "Amazon.sa::Lenovo LOQ 15 Gaming Laptop, Intel Core i7-13650HX, NVIDIA GeForce RTX 5060": {
@@ -116,59 +126,9 @@
       "store": "Amazon.sa",
       "title": "Lenovo LOQ 15 Gaming Laptop, Intel Core i7-13650HX, NVIDIA GeForce RTX 5060",
       "price": 5606.73,
-      "url": "https://www.amazon.sa/-/en/Lenovo-i7-13650HX-GeForce-Display-Keyboard/dp/B0HLMLDY57/ref=sr_1_19",
-      "prev_price": null,
+      "url": "https://www.amazon.sa/-/en/Lenovo-i7-13650HX-GeForce-Display-Keyboard/dp/B0HLMLDY57/ref=sr_1_20",
+      "prev_price": 5606.73,
       "lowest_price": 5606.73,
-      "status": "tracked"
-    },
-    "Amazon.sa::ASUS TUF Gaming F16\" FHD +144Hz,FX607VJR-TU327W,Intel Core 7 230H, NVIDIA RTX 3050 GPU(6GB GDRR6),16": {
-      "id": "Amazon.sa::ASUS TUF Gaming F16\" FHD +144Hz,FX607VJR-TU327W,Intel Core 7 230H, NVIDIA RTX 3050 GPU(6GB GDRR6),16",
-      "store": "Amazon.sa",
-      "title": "ASUS TUF Gaming F16\" FHD +144Hz,FX607VJR-TU327W,Intel Core 7 230H, NVIDIA RTX 3050 GPU(6GB GDRR6),16GB RAM DDR5, 512GB M.2 SSD, Backlit Chiclet Keyboard 1-Zone RGB, W11 Home, 2.2KG, Aluminum Gray",
-      "price": 5699.0,
-      "url": "https://www.amazon.sa/-/en/ASUS-FX607VJR-TU327W-Backlit-Keyboard-Aluminum/dp/B0HHJV94PM/ref=sr_1_21",
-      "prev_price": null,
-      "lowest_price": 5699.0,
-      "status": "tracked"
-    },
-    "Amazon.sa::Lenovo LOQ Gaming Notebook 15.6\" Ryzen 7 RTX 5050 16GB": {
-      "id": "Amazon.sa::Lenovo LOQ Gaming Notebook 15.6\" Ryzen 7 RTX 5050 16GB",
-      "store": "Amazon.sa",
-      "title": "Lenovo LOQ Gaming Notebook 15.6\" Ryzen 7 RTX 5050 16GB",
-      "price": 5827.0,
-      "url": "https://www.amazon.sa/-/en/Lenovo-Notebook-GeForce-Windows-Eclipse/dp/B0HJD16DDL/ref=sr_1_22",
-      "prev_price": null,
-      "lowest_price": 5827.0,
-      "status": "tracked"
-    },
-    "Amazon.sa::ASUS TUF Gaming F16 Laptop, 16 in FHD Display + 144Hz IPS, Intel Core 5 210H, 16GB DDR5 RAM, 512GB S": {
-      "id": "Amazon.sa::ASUS TUF Gaming F16 Laptop, 16 in FHD Display + 144Hz IPS, Intel Core 5 210H, 16GB DDR5 RAM, 512GB S",
-      "store": "Amazon.sa",
-      "title": "ASUS TUF Gaming F16 Laptop, 16 in FHD Display + 144Hz IPS, Intel Core 5 210H, 16GB DDR5 RAM, 512GB SSD, NVIDIA GeForce RTX 3050 6GB, RGB Backlit Keyboard, Mecha Grey",
-      "price": 4998.0,
-      "url": "https://www.amazon.sa/-/en/ASUS-Display-GeForce-Backlit-Keyboard/dp/B0HB627X66/ref=sr_1_24",
-      "prev_price": null,
-      "lowest_price": 4998.0,
-      "status": "tracked"
-    },
-    "Amazon.sa::HP Victus 15.6 in FHD LED 144Hz Gaming Laptop AMD Ryzen 7 7445HS (Up to 4.7GHz) NVIDIA GeForce RTX 4": {
-      "id": "Amazon.sa::HP Victus 15.6 in FHD LED 144Hz Gaming Laptop AMD Ryzen 7 7445HS (Up to 4.7GHz) NVIDIA GeForce RTX 4",
-      "store": "Amazon.sa",
-      "title": "HP Victus 15.6 in FHD LED 144Hz Gaming Laptop AMD Ryzen 7 7445HS (Up to 4.7GHz) NVIDIA GeForce RTX 4050 6GB GDDR6; 16GB DDR5-5600 RAM; 512GB NVMe M.2 SSD; Wi-Fi 6E; Win 11 Home, Silver Mica (Version",
-      "price": 4799.0,
-      "url": "https://www.amazon.sa/-/en/HP-Victus-GeForce-DDR5-5600-Version/dp/B0FM8VC248/ref=sr_1_25",
-      "prev_price": null,
-      "lowest_price": 4799.0,
-      "status": "tracked"
-    },
-    "Amazon.sa::Lenovo LOQ Essential AMD Ryzen 5 7535HS | NVIDIA RTX 3050 6GB (16GB RAM/512GB SSD/144Hz Refresh Rate": {
-      "id": "Amazon.sa::Lenovo LOQ Essential AMD Ryzen 5 7535HS | NVIDIA RTX 3050 6GB (16GB RAM/512GB SSD/144Hz Refresh Rate",
-      "store": "Amazon.sa",
-      "title": "Lenovo LOQ Essential AMD Ryzen 5 7535HS | NVIDIA RTX 3050 6GB (16GB RAM/512GB SSD/144Hz Refresh Rate/15.6\" (39.6cm)/Windows 11/Office Home 2024/3 Mon. Game Pass/Grey/1.8Kg), 83S000G8IN Gaming Laptop",
-      "price": 5392.0,
-      "url": "https://www.amazon.sa/-/en/Lenovo-Essential-Refresh-Windows-83S000G8IN/dp/B0H268Z1CC/ref=sr_1_29",
-      "prev_price": null,
-      "lowest_price": 5392.0,
       "status": "tracked"
     },
     "Amazon.sa::HP Victus 15 Gaming Laptop 39.6 cm FHD IPS 144Hz AMD 6-core Ryzen 7 7445HS 16GB RAM 512GB SSD GeForc": {
@@ -176,29 +136,39 @@
       "store": "Amazon.sa",
       "title": "HP Victus 15 Gaming Laptop 39.6 cm FHD IPS 144Hz AMD 6-core Ryzen 7 7445HS 16GB RAM 512GB SSD GeForce RTX 4050 Backlit USB-C DTS:X Ultra Wi-Fi 6 Win11 ICP Hub",
       "price": 4759.87,
-      "url": "https://www.amazon.sa/-/en/HP-Victus-Gaming-GeForce-Backlit/dp/B0G2LWJ8YP/ref=sr_1_30",
-      "prev_price": null,
+      "url": "https://www.amazon.sa/-/en/HP-Victus-Gaming-GeForce-Backlit/dp/B0G2LWJ8YP/ref=sr_1_21",
+      "prev_price": 4759.87,
       "lowest_price": 4759.87,
       "status": "tracked"
     },
-    "Amazon.sa::ASUS TUF Gaming A15, AMD Ryzen 7 7435HS Gaming Laptop(NVIDIA RTX 3050-4GB/60W TGP/16GB RAM/512GB SSD": {
-      "id": "Amazon.sa::ASUS TUF Gaming A15, AMD Ryzen 7 7435HS Gaming Laptop(NVIDIA RTX 3050-4GB/60W TGP/16GB RAM/512GB SSD",
+    "Amazon.sa::HP Victus 15.6 in FHD LED 144Hz Gaming Laptop AMD Ryzen 7 7445HS (Up to 4.7GHz) NVIDIA GeForce RTX 4": {
+      "id": "Amazon.sa::HP Victus 15.6 in FHD LED 144Hz Gaming Laptop AMD Ryzen 7 7445HS (Up to 4.7GHz) NVIDIA GeForce RTX 4",
       "store": "Amazon.sa",
-      "title": "ASUS TUF Gaming A15, AMD Ryzen 7 7435HS Gaming Laptop(NVIDIA RTX 3050-4GB/60W TGP/16GB RAM/512GB SSD/FHD/15.6\"/144Hz/RGB KB/48WHr/Windows 11/Graphite Black/2.30 Kg) FA506NCR-HN054W",
-      "price": 5231.0,
-      "url": "https://www.amazon.sa/-/en/ASUS-3050-4GB-Windows-Graphite-FA506NCR-HN054W/dp/B0D5DFR78J/ref=sr_1_31",
-      "prev_price": null,
-      "lowest_price": 5231.0,
+      "title": "HP Victus 15.6 in FHD LED 144Hz Gaming Laptop AMD Ryzen 7 7445HS (Up to 4.7GHz) NVIDIA GeForce RTX 4050 6GB GDDR6; 16GB DDR5-5600 RAM; 512GB NVMe M.2 SSD; Wi-Fi 6E; Win 11 Home, Silver Mica (Version",
+      "price": 4799.0,
+      "url": "https://www.amazon.sa/-/en/HP-Victus-GeForce-DDR5-5600-Version/dp/B0FM8VC248/ref=sr_1_22",
+      "prev_price": 4799.0,
+      "lowest_price": 4799.0,
       "status": "tracked"
     },
-    "Amazon.sa::ASUS TUF A15 (2026), AMD Ryzen 7 170,RTX 3050-4GB,16GB RAM (Upgradeable),512GB SSD,FHD, 15.6\"(39.6 c": {
-      "id": "Amazon.sa::ASUS TUF A15 (2026), AMD Ryzen 7 170,RTX 3050-4GB,16GB RAM (Upgradeable),512GB SSD,FHD, 15.6\"(39.6 c",
+    "Amazon.sa::ASUS TUF Gaming F16\" FHD +144Hz,FX607VJR-TU327W,Intel Core 7 230H, NVIDIA RTX 3050 GPU(6GB GDRR6),16": {
+      "id": "Amazon.sa::ASUS TUF Gaming F16\" FHD +144Hz,FX607VJR-TU327W,Intel Core 7 230H, NVIDIA RTX 3050 GPU(6GB GDRR6),16",
       "store": "Amazon.sa",
-      "title": "ASUS TUF A15 (2026), AMD Ryzen 7 170,RTX 3050-4GB,16GB RAM (Upgradeable),512GB SSD,FHD, 15.6\"(39.6 cm),144Hz,Win 11,M365 Basic(1 Year),Office 24, Graphite Black, 2.3 Kg, FA506NCQ-HN007WS,Gaming Laptop",
-      "price": 5189.0,
-      "url": "https://www.amazon.sa/-/en/ASUS-3050-4GB-Upgradeable-Graphite-FA506NCQ-HN007WS/dp/B09B2DNZFG/ref=sr_1_32",
-      "prev_price": null,
-      "lowest_price": 5189.0,
+      "title": "ASUS TUF Gaming F16\" FHD +144Hz,FX607VJR-TU327W,Intel Core 7 230H, NVIDIA RTX 3050 GPU(6GB GDRR6),16GB RAM DDR5, 512GB M.2 SSD, Backlit Chiclet Keyboard 1-Zone RGB, W11 Home, 2.2KG, Aluminum Gray",
+      "price": 5699.0,
+      "url": "https://www.amazon.sa/-/en/ASUS-FX607VJR-TU327W-Backlit-Keyboard-Aluminum/dp/B0HHJV94PM/ref=sr_1_24",
+      "prev_price": 5699.0,
+      "lowest_price": 5699.0,
+      "status": "tracked"
+    },
+    "Amazon.sa::ASUS TUF Gaming A16 Laptop: AMD Ryzen 7 7445HS, 16 in+145Hz Full HD Display, NVIDIA GeForce RTX 4050": {
+      "id": "Amazon.sa::ASUS TUF Gaming A16 Laptop: AMD Ryzen 7 7445HS, 16 in+145Hz Full HD Display, NVIDIA GeForce RTX 4050",
+      "store": "Amazon.sa",
+      "title": "ASUS TUF Gaming A16 Laptop: AMD Ryzen 7 7445HS, 16 in+145Hz Full HD Display, NVIDIA GeForce RTX 4050, 16GB DDR5 RAM, 512GB SSD, Backlit Keyboard, Windows 11",
+      "price": 5699.0,
+      "url": "https://www.amazon.sa/-/en/ASUS-TUF-Gaming-A16-Laptop/dp/B0FV4B883Y/ref=sr_1_28",
+      "prev_price": 5699.0,
+      "lowest_price": 5699.0,
       "status": "tracked"
     },
     "Amazon.sa::Gaming Laptop GIGABYTE GAMING A16 16.0 FHD+ 165Hz RTX 5060 GDDR7 8G RPL i7-13620H DDR5 16GB*1 Gen4 1": {
@@ -206,8 +176,8 @@
       "store": "Amazon.sa",
       "title": "Gaming Laptop GIGABYTE GAMING A16 16.0 FHD+ 165Hz RTX 5060 GDDR7 8G RPL i7-13620H DDR5 16GB*1 Gen4 1TB DOS KEYBOARD Arabic+English Color - BLACK (CVHI3AE894SD)",
       "price": 6170.52,
-      "url": "https://www.amazon.sa/-/en/GIGABYTE-GAMING-A16-i7-13620H-KEYBOARD/dp/B0GTZ6XWRC/ref=sr_1_35",
-      "prev_price": null,
+      "url": "https://www.amazon.sa/-/en/GIGABYTE-GAMING-A16-i7-13620H-KEYBOARD/dp/B0GTZ6XWRC/ref=sr_1_31",
+      "prev_price": 6170.52,
       "lowest_price": 6170.52,
       "status": "tracked"
     },
@@ -216,29 +186,19 @@
       "store": "Amazon.sa",
       "title": "GIGABYTE Gaming A16 CTH Laptop, 16\" WUXGA IPS 165Hz Display, Intel Core i7-13620H, 16GB RAM, 1TB SSD, GeForce RTX 5050 8GB Graphics, English-Arabic Keyboard, Win11, Black (CTHI3AE894SH)",
       "price": 5399.0,
-      "url": "https://www.amazon.sa/-/en/GIGABYTE-i7-13620H-Graphics-English-Arabic-CTHI3AE894SH/dp/B0GDMZV2LZ/ref=sr_1_36",
-      "prev_price": null,
+      "url": "https://www.amazon.sa/-/en/GIGABYTE-i7-13620H-Graphics-English-Arabic-CTHI3AE894SH/dp/B0GDMZV2LZ/ref=sr_1_34",
+      "prev_price": 5399.0,
       "lowest_price": 5399.0,
       "status": "tracked"
     },
-    "Amazon.sa::Lenovo LOQ 15 AMD Ryzen 7 16GB 512GB SSD RTX 4050 144Hz Luna Grey": {
-      "id": "Amazon.sa::Lenovo LOQ 15 AMD Ryzen 7 16GB 512GB SSD RTX 4050 144Hz Luna Grey",
+    "Amazon.sa::Lenovo LOQ Essential AMD Ryzen 5 7535HS | NVIDIA RTX 3050 6GB (16GB RAM/512GB SSD/144Hz Refresh Rate": {
+      "id": "Amazon.sa::Lenovo LOQ Essential AMD Ryzen 5 7535HS | NVIDIA RTX 3050 6GB (16GB RAM/512GB SSD/144Hz Refresh Rate",
       "store": "Amazon.sa",
-      "title": "Lenovo LOQ 15 AMD Ryzen 7 16GB 512GB SSD RTX 4050 144Hz Luna Grey",
-      "price": 5062.0,
-      "url": "https://www.amazon.sa/-/en/Lenovo-15-Ryzen-512GB-144Hz/dp/B0HHT9KV3B/ref=sr_1_38",
-      "prev_price": null,
-      "lowest_price": 5062.0,
-      "status": "tracked"
-    },
-    "Amazon.sa::ASUS TUF Gaming A16 Laptop: AMD Ryzen 7 7445HS, 16 in+145Hz Full HD Display, NVIDIA GeForce RTX 4050": {
-      "id": "Amazon.sa::ASUS TUF Gaming A16 Laptop: AMD Ryzen 7 7445HS, 16 in+145Hz Full HD Display, NVIDIA GeForce RTX 4050",
-      "store": "Amazon.sa",
-      "title": "ASUS TUF Gaming A16 Laptop: AMD Ryzen 7 7445HS, 16 in+145Hz Full HD Display, NVIDIA GeForce RTX 4050, 16GB DDR5 RAM, 512GB SSD, Backlit Keyboard, Windows 11",
-      "price": 5699.0,
-      "url": "https://www.amazon.sa/-/en/ASUS-TUF-Gaming-A16-Laptop/dp/B0FV4B883Y/ref=sr_1_39",
-      "prev_price": null,
-      "lowest_price": 5699.0,
+      "title": "Lenovo LOQ Essential AMD Ryzen 5 7535HS | NVIDIA RTX 3050 6GB (16GB RAM/512GB SSD/144Hz Refresh Rate/15.6\" (39.6cm)/Windows 11/Office Home 2024/3 Mon. Game Pass/Grey/1.8Kg), 83S000G8IN Gaming Laptop",
+      "price": 5392.0,
+      "url": "https://www.amazon.sa/-/en/Lenovo-Essential-Refresh-Windows-83S000G8IN/dp/B0H268Z1CC/ref=sr_1_37",
+      "prev_price": 5392.0,
+      "lowest_price": 5392.0,
       "status": "tracked"
     },
     "Amazon.sa::Laptop Lenovo LOQ 15AHP9 Ryzen 7 7445HS / 16GB / 512GB / RTX 3050/144Hz (83DX00F1PB)": {
@@ -246,19 +206,49 @@
       "store": "Amazon.sa",
       "title": "Laptop Lenovo LOQ 15AHP9 Ryzen 7 7445HS / 16GB / 512GB / RTX 3050/144Hz (83DX00F1PB)",
       "price": 4661.0,
-      "url": "https://www.amazon.sa/-/en/Laptop-Lenovo-15AHP9-7445HS-83DX00F1PB/dp/B0HG3FDJPS/ref=sr_1_40",
-      "prev_price": null,
+      "url": "https://www.amazon.sa/-/en/Laptop-Lenovo-15AHP9-7445HS-83DX00F1PB/dp/B0HG3FDJPS/ref=sr_1_38",
+      "prev_price": 4661.0,
       "lowest_price": 4661.0,
       "status": "tracked"
     },
-    "Amazon.sa::HP Victus 15 2024 Gaming Laptop, 39.6 cm FHD IPS 144Hz, Intel i5-13420H 8-Core, NVIDIA GeForce RTX 3": {
-      "id": "Amazon.sa::HP Victus 15 2024 Gaming Laptop, 39.6 cm FHD IPS 144Hz, Intel i5-13420H 8-Core, NVIDIA GeForce RTX 3",
+    "Amazon.sa::MSI Cyborg 15 B2RWFKG Gaming Laptop, 15.6 in FHD 144Hz IPS Display, Intel Core 7 240H, 16GB RAM, 1TB": {
+      "id": "Amazon.sa::MSI Cyborg 15 B2RWFKG Gaming Laptop, 15.6 in FHD 144Hz IPS Display, Intel Core 7 240H, 16GB RAM, 1TB",
       "store": "Amazon.sa",
-      "title": "HP Victus 15 2024 Gaming Laptop, 39.6 cm FHD IPS 144Hz, Intel i5-13420H 8-Core, NVIDIA GeForce RTX 3050 6GB GDDR6, 48GB DDR4 2TB SSD, Backlit Keyboard, Wi-Fi 6, Win11 Home, 32GB USB COU",
-      "price": 4866.0,
-      "url": "https://www.amazon.sa/-/en/HP-i5-13420H-GeForce-Backlit-Keyboard/dp/B0FLQ27JWJ/ref=sr_1_45",
+      "title": "MSI Cyborg 15 B2RWFKG Gaming Laptop, 15.6 in FHD 144Hz IPS Display, Intel Core 7 240H, 16GB RAM, 1TB SSD, GeForce RTX 5060 8GB Graphics, ENG US K/B, Win 11",
+      "price": 5829.05,
+      "url": "https://www.amazon.sa/-/en/MSI-B2RWFKG-Display-GeForce-Graphics/dp/B0HM3L7SLD/ref=sr_1_39",
       "prev_price": null,
-      "lowest_price": 4866.0,
+      "lowest_price": 5829.05,
+      "status": "new"
+    },
+    "Amazon.sa::ASUS TUF A15 (2026), AMD Ryzen 7 170,RTX 3050-4GB,16GB RAM (Upgradeable),512GB SSD,FHD, 15.6\"(39.6 c": {
+      "id": "Amazon.sa::ASUS TUF A15 (2026), AMD Ryzen 7 170,RTX 3050-4GB,16GB RAM (Upgradeable),512GB SSD,FHD, 15.6\"(39.6 c",
+      "store": "Amazon.sa",
+      "title": "ASUS TUF A15 (2026), AMD Ryzen 7 170,RTX 3050-4GB,16GB RAM (Upgradeable),512GB SSD,FHD, 15.6\"(39.6 cm),144Hz,Win 11,M365 Basic(1 Year),Office 24, Graphite Black, 2.3 Kg, FA506NCQ-HN007WS,Gaming Laptop",
+      "price": 5189.0,
+      "url": "https://www.amazon.sa/-/en/ASUS-3050-4GB-Upgradeable-Graphite-FA506NCQ-HN007WS/dp/B09B2DNZFG/ref=sr_1_40",
+      "prev_price": 5189.0,
+      "lowest_price": 5189.0,
+      "status": "tracked"
+    },
+    "Amazon.sa::ASUS TUF Gaming A15, AMD Ryzen 7 7435HS Gaming Laptop(NVIDIA RTX 3050-4GB/60W TGP/16GB RAM/512GB SSD": {
+      "id": "Amazon.sa::ASUS TUF Gaming A15, AMD Ryzen 7 7435HS Gaming Laptop(NVIDIA RTX 3050-4GB/60W TGP/16GB RAM/512GB SSD",
+      "store": "Amazon.sa",
+      "title": "ASUS TUF Gaming A15, AMD Ryzen 7 7435HS Gaming Laptop(NVIDIA RTX 3050-4GB/60W TGP/16GB RAM/512GB SSD/FHD/15.6\"/144Hz/RGB KB/48WHr/Windows 11/Graphite Black/2.30 Kg) FA506NCR-HN054W",
+      "price": 5231.0,
+      "url": "https://www.amazon.sa/-/en/ASUS-3050-4GB-Windows-Graphite-FA506NCR-HN054W/dp/B0D5DFR78J/ref=sr_1_43",
+      "prev_price": 5231.0,
+      "lowest_price": 5231.0,
+      "status": "tracked"
+    },
+    "Amazon.sa::ASUS TUF Gaming F16 Laptop, 16 in FHD Display + 144Hz IPS, Intel Core 5 210H, 16GB DDR5 RAM, 512GB S": {
+      "id": "Amazon.sa::ASUS TUF Gaming F16 Laptop, 16 in FHD Display + 144Hz IPS, Intel Core 5 210H, 16GB DDR5 RAM, 512GB S",
+      "store": "Amazon.sa",
+      "title": "ASUS TUF Gaming F16 Laptop, 16 in FHD Display + 144Hz IPS, Intel Core 5 210H, 16GB DDR5 RAM, 512GB SSD, NVIDIA GeForce RTX 3050 6GB, RGB Backlit Keyboard, Mecha Grey",
+      "price": 4998.0,
+      "url": "https://www.amazon.sa/-/en/ASUS-Display-GeForce-Backlit-Keyboard/dp/B0HB627X66/ref=sr_1_44",
+      "prev_price": 4998.0,
+      "lowest_price": 4998.0,
       "status": "tracked"
     }
   }
