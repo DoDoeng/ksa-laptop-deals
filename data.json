@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-31 06:04 PM KSA",
+  "updated_at": "2027-01-01 06:35 PM KSA",
   "items": {
-    "PCD::GIGABYTE Gaming A16 CTH Laptop – 16\" WUXGA IPS 165Hz Display, Intel Core i7-13620H, NVIDIA GeForce R": {
-      "id": "PCD::GIGABYTE Gaming A16 CTH Laptop – 16\" WUXGA IPS 165Hz Display, Intel Core i7-13620H, NVIDIA GeForce R",
-      "store": "PCD",
-      "title": "GIGABYTE Gaming A16 CTH Laptop – 16\" WUXGA IPS 165Hz Display, Intel Core i7-13620H, NVIDIA GeForce RTX 5050 8GB, 16GB RAM, 1TB SSD, English-Arabic Keyboard, DOS, Black (CTHI3AE894SD)",
-      "price": 5199.0,
-      "url": "https://pcd.com.sa/en/product/gigabyte-gaming-a16-cth-laptop-16-wuxga-ips-165-hz-display-intel-core-i7-13620-h-nvidia-ge-force-rtx-5050-8-gb-16-gb-ram-1-tb-ssd-english-arabic-keyboard-dos-black-cthi-3-ae-894-sd",
-      "prev_price": 5199.0,
-      "lowest_price": 5199.0,
-      "status": "tracked"
-    },
     "PCD::GIGABYTE Gaming A16 CVH Laptop – 16\" WUXGA IPS 165Hz Display, Intel Core i7-13620H, NVIDIA GeForce R": {
       "id": "PCD::GIGABYTE Gaming A16 CVH Laptop – 16\" WUXGA IPS 165Hz Display, Intel Core i7-13620H, NVIDIA GeForce R",
       "store": "PCD",
       "title": "GIGABYTE Gaming A16 CVH Laptop – 16\" WUXGA IPS 165Hz Display, Intel Core i7-13620H, NVIDIA GeForce RTX 5060 8GB, 16GB RAM, 1TB SSD, English-Arabic Keyboard, DOS, Black (CVHI3AE894SD)",
       "price": 5599.0,
       "url": "https://pcd.com.sa/en/product/gigabyte-gaming-a16-cvh-laptop-16-wuxga-ips-165-hz-display-intel-core-i7-13620-h-nvidia-ge-force-rtx-5060-8-gb-16-gb-ram-1-tb-ssd-english-arabic-keyboard-dos-black-cvhi-3-ae-894-sd",
-      "prev_price": 5799.0,
+      "prev_price": 5599.0,
       "lowest_price": 5599.0,
-      "status": "drop"
+      "status": "tracked"
+    },
+    "PCD::GIGABYTE Gaming A16 CTH Laptop – 16\" WUXGA IPS 165Hz Display, Intel Core i7-13620H, NVIDIA GeForce R": {
+      "id": "PCD::GIGABYTE Gaming A16 CTH Laptop – 16\" WUXGA IPS 165Hz Display, Intel Core i7-13620H, NVIDIA GeForce R",
+      "store": "PCD",
+      "title": "GIGABYTE Gaming A16 CTH Laptop – 16\" WUXGA IPS 165Hz Display, Intel Core i7-13620H, NVIDIA GeForce RTX 5050 8GB, 16GB RAM, 1TB SSD, English-Arabic Keyboard, Win11, Black (CTHI3AE894SH)",
+      "price": 5299.0,
+      "url": "https://pcd.com.sa/en/product/gigabyte-gaming-a16-cth-laptop-16-wuxga-ips-165-hz-display-intel-core-i7-13620-h-nvidia-ge-force-rtx-5050-8-gb-16-gb-ram-1-tb-ssd-english-arabic-keyboard-win11-black-cthi-3-ae-894-sh",
+      "prev_price": 5199.0,
+      "lowest_price": 5199.0,
+      "status": "tracked"
     },
     "Amazon.sa::Lenovo LOQ 15ARP10E, 15.6-inch 144Hz FHD IPS Display, AMD Ryzen 7 170, 16GB DDR5 RAM, 512GB SSD, NVI": {
       "id": "Amazon.sa::Lenovo LOQ 15ARP10E, 15.6-inch 144Hz FHD IPS Display, AMD Ryzen 7 170, 16GB DDR5 RAM, 512GB SSD, NVI",
